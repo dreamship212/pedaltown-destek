@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedal Town · Privacy policy</title>
+<meta name="description" content="Privacy policy of the game Pedal Town. No personal data is collected.">
+<link rel="icon" href="ikon.jpg">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div class="tabela"><img src="tabela.jpg" width="886" height="950" alt="Pedal Town"></div>
+<main>
+<nav>
+<a href="index.html" data-tr="YARDIM" data-en="HELP">HELP</a>
+<a href="gizlilik.html" data-tr="GİZLİLİK" data-en="PRIVACY" aria-current="page">PRIVACY</a>
+<span class="sag"><button id="d-tr" type="button">TR</button><button id="d-en" type="button">EN</button></span>
+</nav>
+<section id="tr" lang="tr" data-baslik="Pedal Town · Gizlilik politikası">
+<h1>Gizlilik politikası</h1>
+<p class="soluk">Son güncelleme: 23 Aralık 2026</p>
+<p class="buyuk">Kısası: Pedal Town senden kişisel veri toplamaz.</p>
+<h2>Cihazında kalanlar</h2>
+<p>Kasaban, ayarların ve seçtiğin dil yalnızca kendi cihazında saklanır. Telefonunu yedekliyorsan bu bilgiler Apple’ın aldığı yedeğe girebilir. Oyunu sildiğinde cihazından da silinir.</p>
+<h2>Oyunda olmayanlar</h2>
+<p>Hesap, reklam, istatistik ve izleme yok. Oyunun sunucusu yok; oynarken bize ya da başkasına bilgi gitmez.</p>
+<h2>Bildirimler</h2>
+<p>İzin verirsen hatırlatmaları oyun, telefonunun içinde kurar. Bunun için dışarıya bilgi gönderilmez. İstediğin an oyunun ayarlarından ya da iOS Ayarları’ndan kapatabilirsin.</p>
+<h2>Satın alma</h2>
+<p>Oyunu App Store’dan alırsın. Ödemeyi Apple işler; kart bilgilerini ve kimliğini görmeyiz.</p>
+<h2>Bize yazarsan</h2>
+<p>Yalnızca gönderdiğin e‑postayı ve adresini görürüz, onları da cevap vermek için kullanırız. Yazışmayı silmemizi istersen sileriz.</p>
+<h2>Çocuklar</h2>
+<p>Kimseden veri toplamadığımız için çocuklardan da toplamayız.</p>
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni hâli ve tarihi bu sayfada yer alır.</p>
+<h2>İletişim</h2>
+<p>Taha Yasin Şimşek: <a href="mailto:tahayasin.simsek@icloud.com?subject=Pedal%20Town%20gizlilik">tahayasin.simsek@icloud.com</a></p>
+</section>
+<section id="en" lang="en" data-baslik="Pedal Town · Privacy policy">
+<h1>Privacy policy</h1>
+<p class="soluk">Last updated: 23 December 2026</p>
+<p class="buyuk">In short: Pedal Town collects no personal data from you.</p>
+<h2>What stays on your device</h2>
+<p>Your town, your settings and your language are saved on your own device only. If you back up your phone, they may be part of the backup Apple makes. Deleting the game deletes them from the device.</p>
+<h2>What the game does not have</h2>
+<p>No accounts, no ads, no analytics, no tracking. The game has no server, and nothing is sent to us or anyone else while you play.</p>
+<h2>Notifications</h2>
+<p>If you allow them, the game sets its reminders inside your phone. No information leaves the device for this. You can turn them off at any time in the game’s settings or in iOS Settings.</p>
+<h2>Buying the game</h2>
+<p>You buy the game from the App Store. Apple processes the payment; we never see your card or your identity.</p>
+<h2>If you write to us</h2>
+<p>We see only the email you send and your address, and we use them to answer you. Ask us to delete the conversation and we will.</p>
+<h2>Children</h2>
+<p>We collect data from no one, and that includes children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version and its date will appear on this page.</p>
+<h2>Contact</h2>
+<p>Taha Yasin Şimşek: <a href="mailto:tahayasin.simsek@icloud.com?subject=Pedal%20Town%20privacy">tahayasin.simsek@icloud.com</a></p>
+</section>
+</main>
+<script>
+// Sayfa dili: önce ziyaretçinin tarayıcı dili, sonra seçtiği dil. Hiçbir şey saklanmaz, hiçbir yere gönderilmez.
+(function () {
+  var diller = ["tr", "en"], istek = location.hash.slice(1);
+  function sec(d) {
+    diller.forEach(function (x) { document.getElementById(x).hidden = x !== d; document.getElementById("d-" + x).setAttribute("aria-pressed", x === d); });
+    document.documentElement.lang = d; document.title = document.getElementById(d).dataset.baslik;
+    document.querySelectorAll("nav a").forEach(function (a) { a.textContent = a.dataset[d]; a.href = a.getAttribute("href").split("#")[0] + "#" + d; });
+  }
+  diller.forEach(function (x) { document.getElementById("d-" + x).onclick = function () { sec(x); }; });
+  sec(diller.indexOf(istek) >= 0 ? istek : (navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
+})();
+</script>
+</body>
+</html>

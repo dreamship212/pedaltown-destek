@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedal Town · Help</title>
+<meta name="description" content="Help and contact for the game Pedal Town.">
+<link rel="icon" href="ikon.jpg">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div class="tabela"><img src="tabela.jpg" width="886" height="950" alt="Pedal Town"></div>
+<main>
+<nav>
+<a href="index.html" data-tr="YARDIM" data-en="HELP" aria-current="page">HELP</a>
+<a href="gizlilik.html" data-tr="GİZLİLİK" data-en="PRIVACY">PRIVACY</a>
+<span class="sag"><button id="d-tr" type="button">TR</button><button id="d-en" type="button">EN</button></span>
+</nav>
+<section id="tr" lang="tr" data-baslik="Pedal Town · Yardım">
+<h1>Bir yerde mi takıldın?</h1>
+<p class="buyuk">Önce aşağıya bak. Cevabın yoksa yaz; her mesajı okuyoruz.</p>
+<h2>Sık sorulanlar</h2>
+<details><summary>İlerlemem kayboldu, geri gelir mi?</summary><p>İlerlemen yalnızca kendi cihazında durur. Oyunu silersen o da silinir. Telefonunu iCloud’a ya da bilgisayara yedekliyorsan, o yedeği geri yüklediğinde kasaban da geri gelir.</p></details>
+<details><summary>Işıklar neden titriyor?</summary><p>Kasaba ürettiğinden fazla elektrik istiyor. İşçi al, işçileri güçlendir ya da sol alttaki düğmeyle tempoyu artır. Trafoya dokunup PİL’i büyütmek de işe yarar.</p></details>
+<details><summary>Sigorta atınca ne yapmalıyım?</summary><p>Trafonun üstündeki kırmızı uyarıya dokun. Hızlı tempo daha çok sigorta attırır; trafodan KALKAN’ı yükseltmek bunu azaltır.</p></details>
+<details><summary>Koltuğa nasıl otururum?</summary><p>Bir kasabada 30 işçiye ulaştığında koltuktaki adam eşyasını toplar. Gerisini izle.</p></details>
+<details><summary>Yeni kasabaya nasıl geçerim?</summary><p>Dönme dolabı bataryadaki elektrikle tamamla, sonra üstündeki yıldıza dokun. Yeni kasabada sıfırdan başlarsın ama kazancın kalıcı olarak artar.</p></details>
+<details><summary>Sesi, titreşimi ya da bildirimi nasıl kapatırım?</summary><p>Sol üstteki dişliye dokun. Hepsi orada, oyunun dili de öyle.</p></details>
+<details><summary>İnternet gerekiyor mu?</summary><p>Hayır. Oyun bağlantı olmadan da baştan sona oynanır.</p></details>
+<details><summary>Param iade edilir mi?</summary><p>Ödemeyi Apple alır, iadeyi de Apple yapar. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden isteyebilirsin.</p></details>
+<h2>Bize yaz</h2>
+<p>Hata bildiriyorsan telefonunun modelini, iOS sürümünü ve ne yaparken olduğunu ekle. Ekran görüntüsü çok işimize yarar.</p>
+<p><a class="posta" href="mailto:tahayasin.simsek@icloud.com?subject=Pedal%20Town">tahayasin.simsek@icloud.com</a></p>
+<p class="soluk">© 2026 Taha Yasin Şimşek</p>
+</section>
+<section id="en" lang="en" data-baslik="Pedal Town · Help">
+<h1>Stuck somewhere?</h1>
+<p class="buyuk">Look here first. If the answer is missing, write to us. We read every message.</p>
+<h2>Common questions</h2>
+<details><summary>My progress is gone. Can I get it back?</summary><p>Your progress is stored only on your own device, so deleting the game deletes it. If you back up your phone to iCloud or a computer, restoring that backup brings your town back.</p></details>
+<details><summary>Why are the lights flickering?</summary><p>The town wants more power than you make. Hire workers, upgrade them, or raise the tempo with the button at the bottom left. A bigger BATTERY helps too: tap the transformer.</p></details>
+<details><summary>The fuse blew. What now?</summary><p>Tap the red warning above the transformer. A fast tempo blows more fuses; upgrading the SHIELD at the transformer means fewer of them.</p></details>
+<details><summary>How do I get the chair?</summary><p>Reach 30 workers in a town and the man in the chair starts packing. Then just watch.</p></details>
+<details><summary>How do I move to a new town?</summary><p>Finish the Ferris wheel with battery power, then tap the star above it. You start from zero there, but everything earns more for good.</p></details>
+<details><summary>How do I turn off sound, vibration or notifications?</summary><p>Tap the gear at the top left. They are all there, and so is the language.</p></details>
+<details><summary>Do I need the internet?</summary><p>No. The whole game works without a connection.</p></details>
+<details><summary>Can I get a refund?</summary><p>Apple takes the payment and handles refunds. You can ask at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+<h2>Write to us</h2>
+<p>For a bug, tell us your phone model, your iOS version and what you were doing. A screenshot helps a lot.</p>
+<p><a class="posta" href="mailto:tahayasin.simsek@icloud.com?subject=Pedal%20Town">tahayasin.simsek@icloud.com</a></p>
+<p class="soluk">© 2026 Taha Yasin Şimşek</p>
+</section>
+</main>
+<script>
+// Sayfa dili: önce ziyaretçinin tarayıcı dili, sonra seçtiği dil. Hiçbir şey saklanmaz, hiçbir yere gönderilmez.
+(function () {
+  var diller = ["tr", "en"], istek = location.hash.slice(1);
+  function sec(d) {
+    diller.forEach(function (x) { document.getElementById(x).hidden = x !== d; document.getElementById("d-" + x).setAttribute("aria-pressed", x === d); });
+    document.documentElement.lang = d; document.title = document.getElementById(d).dataset.baslik;
+    document.querySelectorAll("nav a").forEach(function (a) { a.textContent = a.dataset[d]; a.href = a.getAttribute("href").split("#")[0] + "#" + d; });
+  }
+  diller.forEach(function (x) { document.getElementById("d-" + x).onclick = function () { sec(x); }; });
+  sec(diller.indexOf(istek) >= 0 ? istek : (navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
+})();
+</script>
+</body>
+</html>
